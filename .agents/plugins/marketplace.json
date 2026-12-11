@@ -1,0 +1,17 @@
+{
+  "name": "fax-archaeologist-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "fax-archaeologist",
+      "source": {
+        "source": "github",
+        "repo": "himanshu5trpth/fax-archaeologist"
+      },
+      "description": "Fax Archaeologist: Dig the right document out of the fax pile.",
+      "version": "0.1.0"
+    }
+  ]
+}

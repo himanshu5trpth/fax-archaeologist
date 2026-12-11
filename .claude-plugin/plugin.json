@@ -1,0 +1,12 @@
+{
+  "name": "fax-archaeologist",
+  "version": "0.1.0",
+  "description": "Fax Archaeologist: Dig the right document out of the fax pile.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "skills": [
+    "./skills/faxdig"
+  ]
+}

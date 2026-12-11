@@ -1,0 +1,14 @@
+{
+  "name": "fax-archaeologist-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "fax-archaeologist",
+      "source": "./",
+      "description": "Fax Archaeologist: Dig the right document out of the fax pile.",
+      "version": "0.1.0"
+    }
+  ]
+}

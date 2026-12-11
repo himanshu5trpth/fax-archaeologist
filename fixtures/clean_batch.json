@@ -1,0 +1,30 @@
+{
+  "tenant_id": "clinic-him-01",
+  "subject_id": "batch-901",
+  "policy_version": "fax-route-v1",
+  "feed_current": true,
+  "scope_complete": true,
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "aaa111",
+      "patient_token": "SYNTH-PT-10",
+      "doc_type": "consult_note",
+      "text": "Cardiology consult summary for SYNTH-PT-10."
+    },
+    {
+      "page": 2,
+      "sha256": "bbb222",
+      "patient_token": "SYNTH-PT-10",
+      "doc_type": "consult_note",
+      "text": "Page 2 of 2 echocardiogram impression."
+    },
+    {
+      "page": 3,
+      "sha256": "aaa111",
+      "patient_token": "SYNTH-PT-10",
+      "doc_type": "consult_note",
+      "text": "Duplicate transmission of Page 1."
+    }
+  ]
+}
